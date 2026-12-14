@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "site": "https://thefuturestudio.online",
+  "documents": [
+    {
+      "path": "/ai-automation-services/",
+      "url": "https://thefuturestudio.online/ai-automation-services/",
+      "lang": "en",
+      "title": "AI Automation Services for Service Businesses",
+      "description": "WhatsApp automation, AI voice receptionists, booking workflows, and follow-up systems built for clinics, real estate, hospitality, and professional services.",
+      "headings": ["WhatsApp Automation", "AI Voice Receptionists", "Human Handoff Boundaries"],
+      "chunks": [
+        "The Future Studio builds production WhatsApp automation, AI receptionists, and follow-up workflows for service businesses in Panama and internationally.",
+        "Every workflow enforces explicit human-handoff guardrails so medical, legal, financial, and urgent escalations route directly to qualified staff."
+      ]
+    },
+    {
+      "path": "/tfs-pricing/",
+      "url": "https://thefuturestudio.online/tfs-pricing/",
+      "lang": "en",
+      "title": "Pricing & Engagement Tiers — The Future Studio",
+      "description": "Transparent starting pricing: Free 30-minute Business & Workflow Review, Modular systems ($700-$1,500 setup + $200-$300/mo), Start ($4,500 + $1,500/mo), and custom Grow/Scale proposals.",
+      "headings": ["Free 30-Minute Review", "Modular Single-Workflow Systems", "Start Complete Customer Workflow", "Grow & Scale"],
+      "chunks": [
+        "Start Complete Customer Workflow is $4,500 USD setup plus $1,500/month on a 12-month term for one team and one calendar.",
+        "Individual modular systems start between $700 and $1,500 setup plus $200 to $300/month. Grow and Scale engagements are scoped via custom proposal after a free 30-minute review."
+      ]
+    },
+    {
+      "path": "/developers/",
+      "url": "https://thefuturestudio.online/developers/",
+      "lang": "en",
+      "title": "Developer & AI Agent Discovery Reference",
+      "description": "Level-5 Agent-Native endpoints: Streamable HTTP MCP server, A2A agent card, llms.txt, Markdown content negotiation, API catalog, and DNS-AID records.",
+      "headings": ["Streamable HTTP MCP", "A2A Agent Card", "Agent Search", "DNS-AID"],
+      "chunks": [
+        "Connect directly to the read-only stateless Streamable HTTP MCP endpoint at /mcp or inspect /.well-known/mcp/server-card.json for tool metadata.",
+        "All public HTML routes support Accept: text/markdown content negotiation and expose RFC 8288 Link discovery headers."
+      ]
+    },
+    {
+      "path": "/es/agencia-automatizacion-ia-panama/",
+      "url": "https://thefuturestudio.online/es/agencia-automatizacion-ia-panama/",
+      "lang": "es",
+      "title": "Agencia de Automatizacion con IA en Panama",
+      "description": "Automatizacion de WhatsApp, recepcionistas de voz con IA y flujos de reservas en espanol e ingles para empresas de servicios en Panama.",
+      "headings": ["Automatizacion con IA en Panama", "Atencion por WhatsApp y Llamadas", "Traspaso Humano Seguro"],
+      "chunks": [
+        "Ayudamos a clinicas, inmobiliarias, hoteles y firmas de servicios en Panama a responder llamadas y mensajes de WhatsApp en segundos con traspaso humano controlado.",
+        "Agenda una revision gratuita de 30 minutos en https://thefuturestudio.online/book-audit/es/ para mapear tu flujo de atencion."
+      ]
+    },
+    {
+      "path": "/es/automatizacion-whatsapp-panama/",
+      "url": "https://thefuturestudio.online/es/automatizacion-whatsapp-panama/",
+      "lang": "es",
+      "title": "Automatizacion de WhatsApp Business en Panama",
+      "description": "Flujos confiables de WhatsApp Business con IA y reglas deterministicas de escalacion a agentes humanos en Panama.",
+      "headings": ["WhatsApp Business API", "Escalacion a Humanos", "Horarios y Seguimiento"],
+      "chunks": [
+        "Implementamos automatizacion de WhatsApp Business con deteccion de intenciones, agendamiento automatico y escalacion inmediata a personal humano ante casos sensibles o urgentes."
+      ]
+    }
+  ]
+}

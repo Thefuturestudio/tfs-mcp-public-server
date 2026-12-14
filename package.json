@@ -1,0 +1,31 @@
+{
+  "name": "tfs-mcp-public-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency stateless Streamable HTTP MCP server (protocol 2025-06-18) for exposing read-only public website search and canonical company context to AI agents.",
+  "main": "src/mcp-handler.js",
+  "scripts": {
+    "start": "node src/local-server.js",
+    "test": "node --test tests/mcp.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "streamable-http",
+    "ai-agents",
+    "agent-ready",
+    "vercel",
+    "serverless",
+    "aeo",
+    "geo"
+  ],
+  "author": "The Future Studio Agency, LLC <info@thefuturestudio.online>",
+  "license": "MIT",
+  "homepage": "https://thefuturestudio.online/developers/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thefuturestudio/tfs-mcp-public-server.git"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

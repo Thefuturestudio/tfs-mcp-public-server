@@ -1,0 +1,35 @@
+{
+  "name": "The Future Studio",
+  "legalName": "The Future Studio Agency, LLC",
+  "url": "https://thefuturestudio.online/",
+  "description": "The Future Studio helps service businesses in Panama and internationally answer calls and WhatsApp messages, manage booking requests, and follow up in English and Spanish.",
+  "languages": ["English", "Spanish"],
+  "markets": ["Panama", "United States", "International"],
+  "services": [
+    "AI voice agents",
+    "WhatsApp automation with human handoff",
+    "AI receptionists and booking workflows",
+    "Lead qualification and follow-up automation",
+    "Agent-native websites and AI assistants",
+    "Custom apps and operational dashboards"
+  ],
+  "pricing": {
+    "currency": "USD",
+    "consultation": "Free 30-minute Business & Workflow Review",
+    "bookingUrl": "https://thefuturestudio.online/book-audit/",
+    "pricingUrl": "https://thefuturestudio.online/tfs-pricing/",
+    "pricingUrlEs": "https://thefuturestudio.online/es/precios/",
+    "tiers": {
+      "modular": "Single-workflow systems starting at $700-$1,500 setup + $200-$300/month",
+      "start": "$4,500 setup + $1,500/month on a 12-month term (one team, one calendar)",
+      "growAndScale": "Custom proposal after a free 30-minute consultation"
+    }
+  },
+  "safetyBoundary": "AI supports administration, intake, scheduling, and follow-up. Medical, legal, financial, emergency, and regulated decisions remain with qualified humans.",
+  "contact": {
+    "email": "info@thefuturestudio.online",
+    "phone": "+507 6562 3675",
+    "booking": "https://thefuturestudio.online/book-audit/",
+    "developers": "https://thefuturestudio.online/developers/"
+  }
+}

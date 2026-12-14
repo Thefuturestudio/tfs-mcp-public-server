@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "tfs-mcp-public-server",
+    "title": "The Future Studio Public MCP Server",
+    "version": "1.0.0"
+  },
+  "description": "Zero-dependency read-only stateless Streamable HTTP MCP server for searching public English and Spanish website pages and retrieving canonical company context.",
+  "url": "https://thefuturestudio.online/mcp",
+  "endpoint": "https://thefuturestudio.online/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://thefuturestudio.online/mcp"
+  },
+  "authentication": {
+    "required": false
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": false,
+    "prompts": false
+  },
+  "tools": [
+    {
+      "name": "search_site",
+      "description": "Search indexed public English and Spanish pages and return ranked Markdown snippets with canonical URLs."
+    },
+    {
+      "name": "get_site_context",
+      "description": "Return canonical public company facts, services, starting pricing, safety boundaries, and booking links."
+    }
+  ],
+  "documentationUrl": "https://thefuturestudio.online/developers/"
+}
